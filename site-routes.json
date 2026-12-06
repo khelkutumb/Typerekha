@@ -402,8 +402,7 @@
           "Typerekha is a practice platform, not an official examination authority. Exam-oriented pages are independent preparation simulations; always check the current official notice for eligibility, test format and required keyboard settings."
         ]
       }
-    ],
-    "indexable": false
+    ]
   },
   {
     "path": "/contact",
@@ -426,8 +425,7 @@
           "If a typing passage does not accept the expected characters, mention the language and keyboard or IME you selected. If a game or practice tool does not load, describe what you saw and whether refreshing the page changes the result."
         ]
       }
-    ],
-    "indexable": false
+    ]
   },
   {
     "path": "/privacy-policy",
@@ -435,8 +433,7 @@
     "title": "Privacy Policy | Typerekha",
     "description": "Read how Typerekha handles typing text, local preferences, anonymous session history and website hosting data.",
     "heading": "Privacy policy",
-    "subheading": "What stays in your browser and what the website processes.",
-    "indexable": false
+    "subheading": "What stays in your browser and what the website processes."
   },
   {
     "path": "/terms-and-conditions",
@@ -444,8 +441,7 @@
     "title": "Terms and Conditions | Typerekha",
     "description": "Review the terms for using Typerekha's free typing tests, learning tools and examination practice simulations.",
     "heading": "Terms and conditions",
-    "subheading": "Please read these terms before using the practice tools.",
-    "indexable": false
+    "subheading": "Please read these terms before using the practice tools."
   },
   {
     "path": "/disclaimer",
@@ -453,8 +449,7 @@
     "title": "Typing Practice and Exam Disclaimer | Typerekha",
     "description": "Important information about typing calculations, examination simulations, keyboard layouts and unofficial preparation material.",
     "heading": "Disclaimer",
-    "subheading": "What our scores mean, and where official exam rules apply.",
-    "indexable": false
+    "subheading": "What our scores mean, and where official exam rules apply."
   },
   {
     "path": "/typing-test/kannada",
@@ -1058,8 +1053,7 @@
     "title": "Typerekha Help Centre",
     "description": "Get help with typing tests, untimed practice, Hindi and other language input, privacy and local progress.",
     "heading": "Help and answers",
-    "subheading": "Find answers about typing tests, languages, practice and saved results.",
-    "indexable": false
+    "subheading": "Find answers about typing tests, languages, practice and saved results."
   },
   {
     "path": "/report-a-problem",
@@ -1085,8 +1079,7 @@
     "title": "Cookie Policy | Typerekha",
     "description": "Learn how Typerekha uses browser storage and cookies, and how you can manage your local data.",
     "heading": "Cookie policy",
-    "subheading": "How browser storage and cookies are used on this site.",
-    "indexable": false
+    "subheading": "How browser storage and cookies are used on this site."
   },
   {
     "path": "/how-it-works",
@@ -1184,8 +1177,7 @@
     "title": "Typerekha Accessibility | Keyboard and Reduced Motion",
     "description": "Read about Typerekha's accessibility approach, keyboard focus, responsive layouts, reduced-motion support and ways to report barriers.",
     "heading": "Accessibility",
-    "subheading": "How to use Typerekha across devices and different ways of interacting.",
-    "indexable": false
+    "subheading": "How to use Typerekha across devices and different ways of interacting."
   },
   {
     "path": "/typing-practice-plan",
