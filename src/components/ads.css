@@ -92,3 +92,17 @@
   .typerekha-cookie-actions { width: 100%; }
   .typerekha-cookie-actions button { flex: 1 1 9rem; }
 }
+
+.typerekha-footer .footer-action[type="button"] {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.typerekha-footer .footer-action[type="button"]:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
