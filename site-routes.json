@@ -288,7 +288,23 @@
     "title": "Typing Tools & Calculators | Typerekha",
     "description": "Explore Typerekha's free typing tools, including speed calculation and focused accuracy practice.",
     "heading": "Typing tools",
-    "subheading": "Quick tools for typing speed and accuracy."
+    "subheading": "Quick tools for typing speed and accuracy.",
+    "seoSections": [
+      {
+        "heading": "Typing speed and accuracy tools",
+        "paragraphs": [
+          "Use the typing speed calculator to understand words per minute (WPM), characters per minute (CPM) and how errors affect a result. The accuracy test gives you a focused way to review correct characters and mistakes instead of judging a practice session by speed alone.",
+          "These tools complement the timed typing tests. Use a test to measure a session, then use the calculator or accuracy exercise to understand a particular part of your performance."
+        ]
+      },
+      {
+        "heading": "Choose a tool for your goal",
+        "paragraphs": [
+          "If you want a quick speed estimate, start with the typing speed calculator. If you want to find repeated mistakes, open the accuracy test and practise at a comfortable pace. Return to the same tool after practice to compare results using the same settings.",
+          "Typing measurements are practice indicators. Different tests may use different text, timing and error rules, so compare like with like when tracking progress."
+        ]
+      }
+    ]
   },
   {
     "path": "/tools/speed-calculator",
@@ -401,6 +417,19 @@
         "paragraphs": [
           "Typerekha is a practice platform, not an official examination authority. Exam-oriented pages are independent preparation simulations; always check the current official notice for eligibility, test format and required keyboard settings."
         ]
+      },
+      {
+        "heading": "Language and exam practice",
+        "paragraphs": [
+          "Typing practice is available for English, Hindi and a range of Indian and international languages. Language pages help learners practise the relevant script and keyboard input method. Exam-oriented practice pages provide independent simulations for preparation, not official examination services.",
+          "For government or school examinations, confirm the latest syllabus, permitted keyboard layout, passage format, duration and qualifying rules with the official organiser."
+        ]
+      },
+      {
+        "heading": "A practical way to improve",
+        "paragraphs": [
+          "A useful routine combines short, regular sessions with review. Begin at a pace where you can maintain accuracy, note the keys or words that cause mistakes, and repeat focused exercises before increasing speed. Use the same test duration and language when comparing results over time."
+        ]
       }
     ]
   },
@@ -433,7 +462,23 @@
     "title": "Privacy Policy | Typerekha",
     "description": "Read how Typerekha handles typing text, local preferences, anonymous session history and website hosting data.",
     "heading": "Privacy policy",
-    "subheading": "What stays in your browser and what the website processes."
+    "subheading": "What stays in your browser and what the website processes.",
+    "seoSections": [
+      {
+        "heading": "Information used during practice",
+        "paragraphs": [
+          "Typing exercises use the text you enter to compare it with the displayed passage and calculate practice results such as speed and accuracy. Do not enter passwords, payment details, private messages or other confidential information into a typing exercise.",
+          "Some features may use browser storage for local preferences or progress. Browser storage is controlled by your device and browser, and can be removed through the browser's site-data settings."
+        ]
+      },
+      {
+        "heading": "Hosting, services and your choices",
+        "paragraphs": [
+          "When you visit a website, hosting and security services may process technical request information such as the requested page, browser details and network information to deliver and protect the service. The information handled can depend on enabled features and service configuration.",
+          "You can manage browser cookies and storage through your browser settings. For privacy questions or a request about website information, use the contact details published on Typerekha and avoid sending passwords or private typing content."
+        ]
+      }
+    ]
   },
   {
     "path": "/terms-and-conditions",
@@ -441,7 +486,23 @@
     "title": "Terms and Conditions | Typerekha",
     "description": "Review the terms for using Typerekha's free typing tests, learning tools and examination practice simulations.",
     "heading": "Terms and conditions",
-    "subheading": "Please read these terms before using the practice tools."
+    "subheading": "Please read these terms before using the practice tools.",
+    "seoSections": [
+      {
+        "heading": "Acceptable use",
+        "paragraphs": [
+          "Use Typerekha lawfully and respectfully. Do not attempt to disrupt the service, bypass security controls, upload malicious content, misuse forms or use the website to harass other people. You are responsible for ensuring that any text you choose to practise with is appropriate and that you have permission to use it.",
+          "Do not treat practice results as an official certificate, examination score or professional assessment unless a specific service expressly says otherwise."
+        ]
+      },
+      {
+        "heading": "Availability and changes",
+        "paragraphs": [
+          "The website and its tools may be updated, changed or temporarily unavailable while maintenance or improvements are made. We aim to keep practice features useful, but do not guarantee uninterrupted access, error-free operation on every device or permanent retention of local browser data.",
+          "You should check official examination sources for current rules and keep your own copy of any progress information that is important to you."
+        ]
+      }
+    ]
   },
   {
     "path": "/disclaimer",
@@ -449,7 +510,23 @@
     "title": "Typing Practice and Exam Disclaimer | Typerekha",
     "description": "Important information about typing calculations, examination simulations, keyboard layouts and unofficial preparation material.",
     "heading": "Disclaimer",
-    "subheading": "What our scores mean, and where official exam rules apply."
+    "subheading": "What our scores mean, and where official exam rules apply.",
+    "seoSections": [
+      {
+        "heading": "Practice scores are estimates",
+        "paragraphs": [
+          "Typing speed, accuracy and characters-per-minute results are calculated from the text, duration and error rules used by the selected exercise. A result is a practice measurement, not a guarantee of performance in a different test, workplace or examination.",
+          "Different platforms may count words, corrected errors, punctuation and elapsed time differently. Compare results from the same tool and settings, and use several sessions rather than relying on one unusually high or low score."
+        ]
+      },
+      {
+        "heading": "Exam preparation is independent",
+        "paragraphs": [
+          "Exam-oriented passages and practice modes are independent learning simulations. Typerekha is not an examination authority and does not represent or certify results for CPCT, SSC, school boards or government recruitment bodies.",
+          "Always consult the official notification for current eligibility, language options, keyboard layout, test duration, scoring method and qualifying marks."
+        ]
+      }
+    ]
   },
   {
     "path": "/typing-test/kannada",
@@ -1053,7 +1130,23 @@
     "title": "Typerekha Help Centre",
     "description": "Get help with typing tests, untimed practice, Hindi and other language input, privacy and local progress.",
     "heading": "Help and answers",
-    "subheading": "Find answers about typing tests, languages, practice and saved results."
+    "subheading": "Find answers about typing tests, languages, practice and saved results.",
+    "seoSections": [
+      {
+        "heading": "Typing and language input",
+        "paragraphs": [
+          "If a test does not accept the characters you expect, check the selected language and the keyboard or input method configured on your device. Hindi and other non-English scripts may require an operating-system keyboard or IME. Refresh the page after changing the input method if the text field does not update.",
+          "If a passage does not appear or a timer behaves unexpectedly, reload the page, try a current browser version and temporarily disable extensions that may block scripts or keyboard input."
+        ]
+      },
+      {
+        "heading": "Understanding results and progress",
+        "paragraphs": [
+          "Words per minute (WPM) is a common typing-speed measure, while accuracy describes how much of the entered text matches the target. Review both measures: increasing speed while accuracy falls may indicate that you need slower, more focused practice.",
+          "For a fair comparison, use the same language, duration and exercise type. Local progress or preferences may depend on browser storage, so clearing site data or switching devices can affect what remains available."
+        ]
+      }
+    ]
   },
   {
     "path": "/report-a-problem",
@@ -1079,7 +1172,23 @@
     "title": "Cookie Policy | Typerekha",
     "description": "Learn how Typerekha uses browser storage and cookies, and how you can manage your local data.",
     "heading": "Cookie policy",
-    "subheading": "How browser storage and cookies are used on this site."
+    "subheading": "How browser storage and cookies are used on this site.",
+    "seoSections": [
+      {
+        "heading": "Cookies and browser storage",
+        "paragraphs": [
+          "Cookies are small pieces of information that a website can store in a browser. Browser storage is a separate mechanism that websites may use for preferences or locally saved progress. Typerekha features may use browser storage to remember local settings or session information where that feature is provided.",
+          "The exact storage available depends on your browser settings and whether private browsing, content blocking or automatic clearing is enabled. Blocking storage may affect convenience features, but should not change the basic purpose of a typing exercise."
+        ]
+      },
+      {
+        "heading": "Managing stored information",
+        "paragraphs": [
+          "You can review or clear site data in your browser's privacy or site-settings controls. Clearing cookies and storage may sign you out or remove locally saved preferences and progress. Check whether you need to keep any local records before clearing them.",
+          "For details about information handled by the website and its hosting or service providers, read the Privacy Policy."
+        ]
+      }
+    ]
   },
   {
     "path": "/how-it-works",
@@ -1177,7 +1286,23 @@
     "title": "Typerekha Accessibility | Keyboard and Reduced Motion",
     "description": "Read about Typerekha's accessibility approach, keyboard focus, responsive layouts, reduced-motion support and ways to report barriers.",
     "heading": "Accessibility",
-    "subheading": "How to use Typerekha across devices and different ways of interacting."
+    "subheading": "How to use Typerekha across devices and different ways of interacting.",
+    "seoSections": [
+      {
+        "heading": "Using the site with different input methods",
+        "paragraphs": [
+          "Typing tests depend on the keyboard layout and input method configured on your device. For Hindi and other languages, select the appropriate system keyboard or input method before starting. If characters appear incorrectly, test the input in another text field and check your operating-system language settings.",
+          "You can use browser zoom to enlarge the interface. On desktop, keyboard navigation and visible focus indicators help move between interactive controls; touch users can use the same tools on supported mobile layouts."
+        ]
+      },
+      {
+        "heading": "Report an accessibility barrier",
+        "paragraphs": [
+          "If a control is difficult to reach, text is hard to read, or a practice activity does not work with your preferred input method, report the page and device details through the contact or feedback options. Do not include passwords or private information in a report.",
+          "Accessibility can vary with the browser, operating system, assistive technology and keyboard configuration. We use feedback to identify and improve barriers across the practice experience."
+        ]
+      }
+    ]
   },
   {
     "path": "/typing-practice-plan",
