@@ -52,7 +52,7 @@ function buildStructuredData(route, url) {
 }
 
 function buildFallback(route) {
-  const currentPath = route.path === "/" ? "/" : route.path.replace(/\\/+$/u, "");
+  const currentPath = route.path === "/" ? "/" : route.path.replace(/\/+$/u, "");
   const parentPath = currentPath === "/" ? null : currentPath.slice(0, currentPath.lastIndexOf("/")) || "/";
   const directChildren = routeData.filter((item) => item.indexable !== false && item.path.startsWith(currentPath === "/" ? "/" : currentPath + "/") && item.path.slice((currentPath === "/" ? "/" : currentPath + "/").length).length > 0 && !item.path.slice((currentPath === "/" ? "/" : currentPath + "/").length).includes("/"));
   const parent = parentPath ? routeData.find((item) => item.path === parentPath && item.indexable !== false) : null;
