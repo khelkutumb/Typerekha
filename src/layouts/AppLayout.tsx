@@ -7,8 +7,8 @@ export default function AppLayout({theme,onThemeToggle,children}:{theme:"light"|
   return <div className="app-frame">
     <a className="skip-link" href="#main-content">Skip to content</a>
     <Header theme={theme} onThemeToggle={onThemeToggle}/>
-    {children}
     <AdsterraIntegration/>
+    {children}
     <Footer/>
     <SitewideCharacterGravity/>
   </div>;
