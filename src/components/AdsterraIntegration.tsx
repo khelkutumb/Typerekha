@@ -11,6 +11,7 @@ const POPUNDER_SRC = "https://abscloud.org/1/f1020deb69739ae9f2b8d2fafe69b60f";
 const SMARTLINK_URL = "https://araplhn.org/4/862847a365e4a63ebe29fbba1b4a1897";
 
 const PAGE_ADS: Record<string, BannerConfig> = {
+  "/": { kind: "banner", key: "c5f67c1d6fe78abb4e1b2fb819eab8b9", width: 728, height: 90 },
   "/about": { kind: "banner", key: "4de9c1f28e07c2a5033fe66d00b7bd06", width: 300, height: 250 },
   "/contact": { kind: "banner", key: "05442c28bea15bf0c5a34eea09a6f9aa", width: 160, height: 600 },
   "/how-it-works": { kind: "native", key: "e3aac26b84601f723895e66b16447f0f" },
