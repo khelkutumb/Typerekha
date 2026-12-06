@@ -1,0 +1,94 @@
+.typerekha-ad-slot {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  width: min(100% - 2rem, 52rem);
+  margin: 2rem auto;
+  padding: 0.85rem;
+  border: 1px solid var(--line, rgba(128,128,128,.25));
+  border-radius: 0.8rem;
+  background: var(--surface, rgba(128,128,128,.04));
+  overflow: hidden;
+}
+.typerekha-ad-label,
+.typerekha-sponsored-link > span {
+  color: var(--muted, #777);
+  font: 600 0.65rem/1.2 system-ui, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.typerekha-ad-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 100%;
+  min-height: 1px;
+  overflow: hidden;
+}
+.typerekha-ad-content iframe {
+  max-width: 100%;
+  border: 0;
+}
+.typerekha-ad-native { max-width: 52rem; }
+.typerekha-sponsored-link {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem .8rem;
+  width: min(100% - 2rem, 52rem);
+  margin: 1.25rem auto 2rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line, rgba(128,128,128,.25));
+  border-radius: .75rem;
+}
+.typerekha-sponsored-link a {
+  color: var(--text, inherit);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.typerekha-cookie-consent {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 1rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 60rem;
+  margin-inline: auto;
+  padding: 1rem 1.1rem;
+  color: var(--text, #171717);
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #d5d5d5);
+  border-radius: 1rem;
+  box-shadow: 0 12px 40px rgba(0,0,0,.18);
+}
+.typerekha-cookie-copy { flex: 1 1 20rem; }
+.typerekha-cookie-copy strong { display: block; margin-bottom: .25rem; }
+.typerekha-cookie-copy p { margin: 0 0 .35rem; font-size: .88rem; line-height: 1.45; }
+.typerekha-cookie-copy a { font-size: .82rem; text-underline-offset: .18em; }
+.typerekha-cookie-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.typerekha-cookie-actions button {
+  min-height: 2.65rem;
+  padding: .65rem .9rem;
+  border: 1px solid var(--line, #aaa);
+  border-radius: .6rem;
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.typerekha-cookie-accept { color: #fff; background: #171717; border-color: #171717 !important; }
+.typerekha-cookie-reject { color: var(--text, #171717); background: transparent; }
+@media (max-width: 560px) {
+  .typerekha-cookie-consent { inset: auto .6rem .6rem; padding: .9rem; }
+  .typerekha-cookie-actions { width: 100%; }
+  .typerekha-cookie-actions button { flex: 1 1 9rem; }
+}
