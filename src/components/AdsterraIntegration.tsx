@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import "./ads.css";
 
@@ -11,6 +11,7 @@ const POPUNDER_SRC = "https://abscloud.org/1/f1020deb69739ae9f2b8d2fafe69b60f";
 const SMARTLINK_URL = "https://araplhn.org/4/862847a365e4a63ebe29fbba1b4a1897";
 
 const PAGE_ADS: Record<string, BannerConfig> = {
+  "/": { kind: "banner", key: "c5f67c1d6fe78abb4e1b2fb819eab8b9", width: 728, height: 90 },
   "/": { kind: "banner", key: "c5f67c1d6fe78abb4e1b2fb819eab8b9", width: 728, height: 90 },
   "/about": { kind: "banner", key: "4de9c1f28e07c2a5033fe66d00b7bd06", width: 300, height: 250 },
   "/contact": { kind: "banner", key: "05442c28bea15bf0c5a34eea09a6f9aa", width: 160, height: 600 },
@@ -31,49 +32,61 @@ declare global {
 function AdSlot({ config }: { config: BannerConfig }) {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  const [isMobile, setIsMobile] = useState(() => window.matchMedia("(max-width: 767px)").matches);
+  useEffect(() => {
+    const media = window.matchMedia("(max-width: 767px)");
+    const update = () => setIsMobile(media.matches);
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+  const activeConfig = useMemo<BannerConfig>(() => (
+    config.kind === "banner" && config.width >= 468 && isMobile
+      ? { kind: "banner", key: "cc965dd8b87ce6e87a3de05349b24ebd", width: 320, height: 50 }
+      : config
+  ), [config, isMobile]);
 
   useEffect(() => {
     const wrapper = wrapperRef.current;
     const container = containerRef.current;
     if (!wrapper || !container) return;
 
-    if (config.kind === "banner") {
+    if (activeConfig.kind === "banner") {
       window.atOptions = {
-        key: config.key,
+        key: activeConfig.key,
         format: "iframe",
-        height: config.height,
-        width: config.width,
+        height: activeConfig.height,
+        width: activeConfig.width,
         params: {}
       };
       const script = document.createElement("script");
-      script.src = `https://bauval.org/22/${config.key}`;
+      script.src = `https://bauval.org/22/${activeConfig.key}`;
       script.async = false;
       script.setAttribute("data-cfasync", "false");
-      script.dataset.typerekhaBanner = config.key;
+      script.dataset.typerekhaBanner = activeConfig.key;
       container.appendChild(script);
       return () => {
         script.remove();
-        if (window.atOptions?.key === config.key) delete window.atOptions;
+        if (window.atOptions?.key === activeConfig.key) delete window.atOptions;
       };
     }
 
     const script = document.createElement("script");
-    script.src = `https://bauval.org/21/${config.key}`;
+    script.src = `https://bauval.org/21/${activeConfig.key}`;
     script.async = true;
     script.setAttribute("fetchpriority", "high");
     script.setAttribute("data-cfasync", "false");
-    script.dataset.typerekhaNative = config.key;
+    script.dataset.typerekhaNative = activeConfig.key;
     wrapper.insertBefore(script, container);
     return () => script.remove();
-  }, [config]);
+  }, [activeConfig]);
 
   return (
-    <section className={`typerekha-ad-slot ${config.kind === "native" ? "typerekha-ad-native" : ""}`} aria-label="Advertisement">
+    <section className={`typerekha-ad-slot ${activeConfig.kind === "native" ? "typerekha-ad-native" : ""}`} aria-label="Advertisement">
       <span className="typerekha-ad-label">Advertisement</span>
       <div ref={wrapperRef} className="typerekha-ad-content">
         <div
           ref={containerRef}
-          id={config.kind === "native" ? `container-${config.key}` : undefined}
+          id={activeConfig.kind === "native" ? `container-${activeConfig.key}` : undefined}
         />
       </div>
     </section>
