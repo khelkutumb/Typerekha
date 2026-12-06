@@ -145,6 +145,7 @@ export function Footer() {
             <h3>{group.title}</h3>
             {group.links.map(([label, href]) => <Link className="footer-action" key={href} to={href}>{label}</Link>)}
             {group.title === "About & support" && <a className="footer-action" href="mailto:khelkutumb@gmail.com?subject=Typerekha%20support">Email support</a>}
+            {group.title === "Policies" && <button className="footer-action" type="button" onClick={() => window.dispatchEvent(new Event("typerekha:open-cookie-settings"))}>Cookie settings</button>}
           </div>
         ))}
       </div>

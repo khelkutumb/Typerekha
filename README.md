@@ -58,6 +58,10 @@ npm run build
 - Each campaign saves its own progress locally. The shared Reset run control clears campaign progress as well as the shared run level.
 - These are original practice activities. Chapter indexes are guided topic maps and should be checked against the learner's current school-board textbook edition.
 
+## Advertising
+
+Adsterra placements are integrated on selected informational pages. Advertising scripts are disabled until a visitor explicitly accepts optional advertising in the cookie notice; visitors can reject or reopen their choice from the footer. Typing tests, practice sessions and exam workflows do not contain banner placements. See `docs/ADSTERRA-INTEGRATION.md` for the placement map and identifiers.
+
 ## Production deployment
 
 Production site: https://typerekha.pages.dev
