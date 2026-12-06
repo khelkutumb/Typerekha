@@ -48,6 +48,7 @@ function AdSlot({ config }: { config: BannerConfig }) {
     const wrapper = wrapperRef.current;
     const container = containerRef.current;
     if (!wrapper || !container) return;
+    container.replaceChildren();
 
     if (activeConfig.kind === "banner") {
       window.atOptions = {
@@ -65,6 +66,7 @@ function AdSlot({ config }: { config: BannerConfig }) {
       container.appendChild(script);
       return () => {
         script.remove();
+        container.replaceChildren();
         if (window.atOptions?.key === activeConfig.key) delete window.atOptions;
       };
     }
