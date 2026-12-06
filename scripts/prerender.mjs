@@ -52,9 +52,16 @@ function buildStructuredData(route, url) {
 }
 
 function buildFallback(route) {
-  const links = routeData
-    .filter((item) => item.path !== route.path && item.indexable !== false && ["/", "/typing-test", "/typing-test/english", "/typing-test/hindi", "/typing-practice", "/lessons", "/games", "/exam-practice", "/tools/speed-calculator", "/keyboard-guide", "/typing-speed-guide", "/about", "/help"].includes(item.path))
-    .slice(0, 9);
+  const currentPath = route.path === "/" ? "/" : route.path.replace(/\\/+$/u, "");
+  const parentPath = currentPath === "/" ? null : currentPath.slice(0, currentPath.lastIndexOf("/")) || "/";
+  const directChildren = routeData.filter((item) => item.indexable !== false && item.path.startsWith(currentPath === "/" ? "/" : currentPath + "/") && item.path.slice((currentPath === "/" ? "/" : currentPath + "/").length).length > 0 && !item.path.slice((currentPath === "/" ? "/" : currentPath + "/").length).includes("/"));
+  const parent = parentPath ? routeData.find((item) => item.path === parentPath && item.indexable !== false) : null;
+  const siblings = parentPath ? routeData.filter((item) => item.path !== route.path && item.indexable !== false && (item.path.slice(0, item.path.lastIndexOf("/")) || "/") === parentPath) : [];
+  const hubPaths = ["/", "/typing-test", "/typing-practice", "/lessons", "/games", "/exam-practice", "/practice/cpct", "/practice/ssc", "/practice/government-exams", "/tools", "/keyboard-guide", "/typing-speed-guide", "/about", "/help"];
+  const hubs = routeData.filter((item) => item.path !== route.path && item.indexable !== false && hubPaths.includes(item.path));
+  const candidates = [...(parent ? [parent] : []), ...directChildren, ...siblings, ...hubs];
+  const seen = new Set();
+  const links = candidates.filter((item) => !seen.has(item.path) && seen.add(item.path)).slice(0, route.path === "/typing-test" ? 28 : route.path === "/" ? 18 : 14);
   const seoSections = (route.seoSections || []).map((section) => {
     const paragraphs = (section.paragraphs || []).map((paragraph) => "<p>" + escapeHtml(paragraph) + "</p>").join("");
     return "<section class=\"seo-content-section\"><h2>" + escapeHtml(section.heading) + "</h2>" + paragraphs + "</section>";
