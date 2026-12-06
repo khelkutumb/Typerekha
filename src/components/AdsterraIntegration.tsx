@@ -138,8 +138,7 @@ export default function AdsterraIntegration() {
     try {
       localStorage.setItem(CONSENT_KEY, choice);
     } catch {
-      // Ads remain disabled if the browser cannot save the visitor's choice.
-      if (choice === "accepted") return;
+      // Keep the visitor's explicit choice for this page session when storage is unavailable.
     }
     if (choice === "rejected" && consent === "accepted") {
       window.location.reload();
